@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-11-28 22:16",
-  "total": 86,
+  "ultima_actualizacion": "2026-11-29 22:16",
+  "total": 84,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -177,11 +177,11 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freeclip-2-inal%c3%a1mbricos/1190965498",
       "angelopolis": {
-        "piezas": 17,
+        "piezas": 15,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 9
+            "piezas": 7
           },
           {
             "color": "Azul",
@@ -252,15 +252,15 @@
       "descuento_pct": 50,
       "url": "https://www.liverpool.com.mx/tienda/pdp/bundle-smartphone-mate-80-pro-oled-6-7-pulgadas/1197566777",
       "angelopolis": {
-        "piezas": 21,
+        "piezas": 19,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 6
+            "piezas": 5
           },
           {
             "color": "Dorado",
-            "piezas": 7
+            "piezas": 6
           },
           {
             "color": "Verde",
@@ -548,9 +548,9 @@
     },
     {
       "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
-      "precio": 61605,
+      "precio": 61440,
       "precio_hasta": null,
-      "precio_lista": 80086,
+      "precio_lista": 79872,
       "descuento_pct": 23,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x3-oled-6-4-pulgadas-mvno/1144551733",
       "angelopolis": {
@@ -842,7 +842,7 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 123,
+        "piezas": 122,
         "colores": [
           {
             "color": "Plateado",
@@ -850,7 +850,7 @@
           },
           {
             "color": "Negro",
-            "piezas": 33
+            "piezas": 32
           },
           {
             "color": "Morado",
@@ -990,7 +990,7 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-7-con-gps/1208054801",
       "angelopolis": {
-        "piezas": 25,
+        "piezas": 22,
         "colores": [
           {
             "color": "Amarillo",
@@ -998,7 +998,7 @@
           },
           {
             "color": "Negro",
-            "piezas": 6
+            "piezas": 5
           },
           {
             "color": "Azul claro",
@@ -1006,11 +1006,11 @@
           },
           {
             "color": "Gris claro",
-            "piezas": 2
+            "piezas": 1
           },
           {
             "color": "Rosa",
-            "piezas": 7
+            "piezas": 6
           }
         ]
       }
@@ -1222,15 +1222,15 @@
       "descuento_pct": 38,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 56,
+        "piezas": 54,
         "colores": [
           {
             "color": "Gris",
-            "piezas": 38
+            "piezas": 37
           },
           {
             "color": "Azul",
-            "piezas": 18
+            "piezas": 17
           }
         ]
       }
@@ -1265,18 +1265,6 @@
       }
     },
     {
-      "nombre": "Tablet Matepad 11.5 S pulgadas con teclado magnético 256 GB de almacenamiento de 12 GB RAM",
-      "precio": 9099,
-      "precio_hasta": null,
-      "precio_lista": 12999,
-      "descuento_pct": 30,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-s-pulgadas-con-teclado-magn%c3%a9tico-256-gb-de-almacenamiento-de-12-gb-ram/1192544064",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Tablet Matepad Pro Max 13 pulgadas 512 GB de almacenamiento de 12 GB RAM",
       "precio": 29599,
       "precio_hasta": null,
@@ -1284,25 +1272,13 @@
       "descuento_pct": 20,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-pro-max-13-pulgadas-512-gb-de-almacenamiento-de-12-gb-ram/1202630771",
       "angelopolis": {
-        "piezas": 7,
+        "piezas": 6,
         "colores": [
           {
             "color": "Azul",
-            "piezas": 7
+            "piezas": 6
           }
         ]
-      }
-    },
-    {
-      "nombre": "Tablet Matepad Se 11 11 pulgadas 128 GB de almacenamiento de 8 GB RAM",
-      "precio": 3999,
-      "precio_hasta": null,
-      "precio_lista": 4999,
-      "descuento_pct": 20,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1159067633",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
