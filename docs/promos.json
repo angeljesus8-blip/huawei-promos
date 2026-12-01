@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-11-29 22:12",
+  "ultima_actualizacion": "2026-12-01 05:35",
   "total": 70,
   "productos": [
     {
@@ -334,14 +334,13 @@
     {
       "nombre": "HUAWEI MatePad Pro Max",
       "categoria": "Tablets",
-      "precio_actual": 34499,
-      "precio_original": 36999,
-      "descuento_pct": 7,
+      "precio_actual": 27499,
+      "precio_original": 29999,
+      "descuento_pct": 8,
       "es_bundle": true,
       "badge": "13.2 pulgadas",
       "regalos": [
         "HUAWEI M-Pencil Pro",
-        "HUAWEI Wireless Mouse",
         "HUAWEI MatePad Mini",
         "HUAWEI MatePad Mini Folio Cover"
       ],
@@ -920,7 +919,7 @@
       "nombre": "16 pulgadas\n\nMateBook D 16",
       "categoria": "Laptops",
       "precio_actual": 16999,
-      "precio_original": null,
+      "precio_original": 22999,
       "badge": "",
       "link": "https://consumer.huawei.com/mx/laptops/matebook-d-16-2024/",
       "descuento_pct": null,
@@ -1036,7 +1035,7 @@
       "nombre": "16 pulgadas\n\nMateBook D 16 2024",
       "categoria": "Laptops",
       "precio_actual": 16999,
-      "precio_original": null,
+      "precio_original": 22999,
       "badge": "",
       "link": "https://consumer.huawei.com/mx/laptops/matebook-d-16-2024/",
       "descuento_pct": null,
