@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-01 05:35",
+  "ultima_actualizacion": "2026-12-02 13:02",
   "total": 70,
   "productos": [
     {
@@ -14,10 +14,7 @@
         "HUAWEI FreeBuds Pro 5",
         "HUAWEI Servicio Premium (Pura 90s Pro Max)"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/pura90s-pro-max/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura90s-pro-buy/?productId=10052119644151"
@@ -34,10 +31,7 @@
         "HUAWEI FreeBuds Pro 5",
         "HUAWEI Servicio Premium (Pura 90s Pro)"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/pura90s-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura90s-pro-buy/?productId=10052537077116"
@@ -67,10 +61,7 @@
       "regalos": [
         "HUAWEI FreeClip"
       ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/pura80/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura-80-series-buy/?productId=10052912736851"
@@ -84,12 +75,9 @@
       "es_bundle": true,
       "badge": "",
       "regalos": [
-        "HUAWEI FreeBuds 6"
+        "HUAWEI FreeBuds Pro 4"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate80-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate80-pro-buy/?productId=10052841726026"
@@ -105,10 +93,7 @@
       "regalos": [
         "HUAWEI WATCH 5 (Cellular + GPS)"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate-x7/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate-x7-buy/?productId=10052689312056"
@@ -116,18 +101,15 @@
     {
       "nombre": "HUAWEI Mate XT ULTIMATE DESIGN",
       "categoria": "Smartphones",
-      "precio_actual": 48999,
+      "precio_actual": 49999,
       "precio_original": 69999,
-      "descuento_pct": 30,
+      "descuento_pct": 29,
       "es_bundle": true,
       "badge": "",
       "regalos": [
         "HUAWEI WATCH Ultimate"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate-xt-ultimate-design/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate-xt-ultimate-design-buy/?productId=10052380026799"
@@ -151,7 +133,7 @@
       "categoria": "Smartphones",
       "precio_actual": null,
       "precio_original": null,
-      "badge": "NUEVO",
+      "badge": "",
       "link": "https://consumer.huawei.com/mx/phones/nova16s-pro/",
       "descuento_pct": null,
       "es_bundle": false,
@@ -162,7 +144,7 @@
       "categoria": "Smartphones",
       "precio_actual": null,
       "precio_original": null,
-      "badge": "NUEVO",
+      "badge": "",
       "link": "https://consumer.huawei.com/mx/phones/nova16s/",
       "descuento_pct": null,
       "es_bundle": false,
@@ -179,10 +161,7 @@
       "regalos": [
         "HUAWEI FreeBuds SE 2"
       ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova15-max/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/nova15-max-buy/?productId=10052617315158"
@@ -198,10 +177,7 @@
       "regalos": [
         "HUAWEI FreeBuds SE 2"
       ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova-y74/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/nova-y74-buy/?productId=10052866308894"
@@ -226,9 +202,11 @@
       "precio_actual": 10999,
       "precio_original": 16999,
       "descuento_pct": 35,
-      "es_bundle": false,
+      "es_bundle": true,
       "badge": "",
-      "regalos": [],
+      "regalos": [
+        "HUAWEI FreeClip"
+      ],
       "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova14-pro/",
@@ -274,10 +252,7 @@
         "HUAWEI FreeBuds Pro 5",
         "HUAWEI Servicio Premium (Pura 90s Pro Max)"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova13-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura90s-pro-buy/?productId=10052119644151"
@@ -294,10 +269,7 @@
         "HUAWEI FreeBuds Pro 5",
         "HUAWEI Servicio Premium (Pura 90s Pro Max)"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova13/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura90s-pro-buy/?productId=10052119644151"
@@ -344,10 +316,7 @@
         "HUAWEI MatePad Mini",
         "HUAWEI MatePad Mini Folio Cover"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-pro-max/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-pro-max-buy/?productId=10052104614053"
@@ -364,10 +333,7 @@
         "HUAWEI FreeBuds Neo",
         "HUAWEI M-Pencil 3ª generación"
       ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-mini/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-mini-buy/?productId=10052489242674"
@@ -385,10 +351,7 @@
         "HUAWEI Wireless Mouse",
         "HUAWEI FreeBuds Neo"
       ],
-      "cupon": {
-        "codigo": "ANBF2000",
-        "monto": 2000
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-air/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-air-buy/?productId=10052346989041"
@@ -407,19 +370,13 @@
     {
       "nombre": "HUAWEI MatePad 11.5\"S",
       "categoria": "Tablets",
-      "precio_actual": 10399,
+      "precio_actual": 8499,
       "precio_original": 12999,
-      "descuento_pct": 20,
-      "es_bundle": true,
+      "descuento_pct": 35,
+      "es_bundle": false,
       "badge": "11.5 pulgadas",
-      "regalos": [
-        "HUAWEI M-Pencil 3ª generación",
-        "HUAWEI FreeBuds SE 2"
-      ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "regalos": [],
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-11-5-s-2026/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-11-5-s-2026-buy/?productId=10052138557340"
@@ -427,20 +384,13 @@
     {
       "nombre": "HUAWEI MatePad 12 X",
       "categoria": "Tablets",
-      "precio_actual": 12999,
+      "precio_actual": 8999,
       "precio_original": 14999,
-      "descuento_pct": 13,
-      "es_bundle": true,
+      "descuento_pct": 40,
+      "es_bundle": false,
       "badge": "12 pulgadas",
-      "regalos": [
-        "HUAWEI M-Pencil 3ª generación",
-        "HUAWEI FreeClip",
-        "HUAWEI WiFi 7 Router BE3 3600Mbps"
-      ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "regalos": [],
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-12-x-2025/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-12-x-2025-buy/"
@@ -448,18 +398,13 @@
     {
       "nombre": "HUAWEI MatePad 11.5",
       "categoria": "Tablets",
-      "precio_actual": 7999,
+      "precio_actual": 6499,
       "precio_original": 9999,
-      "descuento_pct": 20,
-      "es_bundle": true,
+      "descuento_pct": 35,
+      "es_bundle": false,
       "badge": "11.5 pulgadas",
-      "regalos": [
-        "HUAWEI M-Pen Lite"
-      ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "regalos": [],
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-11-5-2025/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-11-5-2025-buy/?productId=10052879783337"
@@ -570,11 +515,11 @@
     {
       "nombre": "HUAWEI WATCH GT 7 Pro",
       "categoria": "Wearables",
-      "precio_actual": 6999,
+      "precio_actual": 4999,
       "precio_original": 8999,
-      "descuento_pct": 22,
+      "descuento_pct": 44,
       "es_bundle": false,
-      "badge": "NUEVO",
+      "badge": "",
       "regalos": [],
       "cupon": null,
       "imagen": null,
@@ -588,7 +533,7 @@
       "precio_original": 6999,
       "descuento_pct": 29,
       "es_bundle": false,
-      "badge": "NUEVO",
+      "badge": "",
       "regalos": [],
       "cupon": null,
       "imagen": null,
@@ -606,10 +551,7 @@
       "regalos": [
         "HUAWEI Extended Warranty 12 Months (WATCH GT Runner 2) MX Bundle"
       ],
-      "cupon": {
-        "codigo": "ANBF300",
-        "monto": 300
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-gt-runner-2/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-gt-runner-2-buy/?productId=10052268123502"
@@ -617,18 +559,13 @@
     {
       "nombre": "HUAWEI WATCH FIT 5 Pro",
       "categoria": "Wearables",
-      "precio_actual": 4999,
+      "precio_actual": 3499,
       "precio_original": 6999,
-      "descuento_pct": 29,
-      "es_bundle": true,
+      "descuento_pct": 50,
+      "es_bundle": false,
       "badge": "",
-      "regalos": [
-        "HUAWEI FreeClip"
-      ],
-      "cupon": {
-        "codigo": "ANBF300",
-        "monto": 300
-      },
+      "regalos": [],
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-fit5-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-fit5-buy/?productId=10052182186467"
@@ -644,10 +581,7 @@
       "regalos": [
         "HUAWEI FreeClip"
       ],
-      "cupon": {
-        "codigo": "ANBF300",
-        "monto": 300
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-fit5/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-fit5-buy/?productId=10052584668667"
@@ -655,18 +589,13 @@
     {
       "nombre": "HUAWEI WATCH D3",
       "categoria": "Wearables",
-      "precio_actual": 6999,
+      "precio_actual": 7999,
       "precio_original": 9999,
-      "descuento_pct": 30,
-      "es_bundle": true,
-      "badge": "NUEVO",
-      "regalos": [
-        "HUAWEI FreeBuds 7i"
-      ],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "descuento_pct": 20,
+      "es_bundle": false,
+      "badge": "",
+      "regalos": [],
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-d3/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-d3-buy/?productId=10052370786376"
@@ -708,10 +637,7 @@
       "es_bundle": false,
       "badge": "",
       "regalos": [],
-      "cupon": {
-        "codigo": "ANBF300",
-        "monto": 300
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-kids-x1-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-kids-x1-buy/?productId=10052130098490"
@@ -733,8 +659,8 @@
     {
       "nombre": "HUAWEI WATCH KIDS 4 Pro",
       "categoria": "Wearables",
-      "precio_actual": 3499,
-      "precio_original": 3999,
+      "precio_actual": 3999,
+      "precio_original": null,
       "badge": "",
       "link": "https://consumer.huawei.com/mx/wearables/k4-pro/",
       "descuento_pct": null,
@@ -772,16 +698,13 @@
     {
       "nombre": "HONMA × HUAWEI WATCH GT 6 Pro",
       "categoria": "Wearables",
-      "precio_actual": 9999,
-      "precio_original": null,
-      "descuento_pct": null,
+      "precio_actual": 4999,
+      "precio_original": 9999,
+      "descuento_pct": 50,
       "es_bundle": false,
       "badge": "",
       "regalos": [],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/honma-huawei-watch-gt6-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-gt6-buy/?productId=10052243184263"
@@ -789,16 +712,13 @@
     {
       "nombre": "HUAWEI WATCH GT 6 Pro",
       "categoria": "Wearables",
-      "precio_actual": 9999,
-      "precio_original": null,
-      "descuento_pct": null,
+      "precio_actual": 4999,
+      "precio_original": 9999,
+      "descuento_pct": 50,
       "es_bundle": false,
       "badge": "",
       "regalos": [],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 800
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-gt6-pro/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-gt6-buy/?productId=10052748714640"
@@ -812,10 +732,7 @@
       "es_bundle": false,
       "badge": "",
       "regalos": [],
-      "cupon": {
-        "codigo": "ANBF800",
-        "monto": 2999
-      },
+      "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-gt6/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-gt6-buy/?productId=10052984554113"
@@ -918,8 +835,8 @@
     {
       "nombre": "16 pulgadas\n\nMateBook D 16",
       "categoria": "Laptops",
-      "precio_actual": 16999,
-      "precio_original": 22999,
+      "precio_actual": 19999,
+      "precio_original": null,
       "badge": "",
       "link": "https://consumer.huawei.com/mx/laptops/matebook-d-16-2024/",
       "descuento_pct": null,
@@ -1034,8 +951,8 @@
     {
       "nombre": "16 pulgadas\n\nMateBook D 16 2024",
       "categoria": "Laptops",
-      "precio_actual": 16999,
-      "precio_original": 22999,
+      "precio_actual": 19999,
+      "precio_original": null,
       "badge": "",
       "link": "https://consumer.huawei.com/mx/laptops/matebook-d-16-2024/",
       "descuento_pct": null,
