@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-04 22:33",
-  "total": 87,
+  "ultima_actualizacion": "2026-12-05 22:24",
+  "total": 85,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -66,11 +66,11 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freeclip-2-inal%c3%a1mbricos/1195409818",
       "angelopolis": {
-        "piezas": 8,
+        "piezas": 7,
         "colores": [
           {
             "color": "Rosa claro",
-            "piezas": 8
+            "piezas": 7
           }
         ]
       }
@@ -95,8 +95,13 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freeclip-2-inal%c3%a1mbricos/1199963429",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 7,
+        "colores": [
+          {
+            "color": "Morado",
+            "piezas": 7
+          }
+        ]
       }
     },
     {
@@ -560,19 +565,14 @@
     },
     {
       "nombre": "Smartband Band 11 unisex con GPS",
-      "precio": 1199,
+      "precio": 1167,
       "precio_hasta": 1999,
-      "precio_lista": null,
-      "descuento_pct": null,
+      "precio_lista": 1199,
+      "descuento_pct": 3,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-unisex-con-gps/1194825801",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Blanco",
-            "piezas": 1
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -676,11 +676,15 @@
       "descuento_pct": 3,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-90s-pro-oled-6-6-pulgadas/1204389108",
       "angelopolis": {
-        "piezas": 2,
+        "piezas": 3,
         "colores": [
           {
             "color": "Rosa claro",
             "piezas": 2
+          },
+          {
+            "color": "Negro",
+            "piezas": 1
           }
         ]
       }
@@ -787,18 +791,6 @@
       "precio_lista": 5828,
       "descuento_pct": 30,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-2-con-gps/1121355455",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Smartwatch Fit 3 con GPS",
-      "precio": 1754,
-      "precio_hasta": null,
-      "precio_lista": 2699,
-      "descuento_pct": 35,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-3-con-gps/1162348486",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -1294,18 +1286,6 @@
             "piezas": 6
           }
         ]
-      }
-    },
-    {
-      "nombre": "Tablet Matepad Se 11 11 pulgadas 128 GB de almacenamiento de 8 GB RAM",
-      "precio": 4499,
-      "precio_hasta": null,
-      "precio_lista": 4999,
-      "descuento_pct": 10,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1159067633",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
