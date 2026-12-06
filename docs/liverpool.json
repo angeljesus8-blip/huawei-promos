@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-05 22:24",
-  "total": 85,
+  "ultima_actualizacion": "2026-12-06 22:30",
+  "total": 84,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -384,9 +384,9 @@
     },
     {
       "nombre": "Laptop W9611 16 pulgadas Full HD Intel Core i9 Intel Arc 16 GB RAM 1 TB",
-      "precio": 27069,
+      "precio": 26099,
       "precio_hasta": null,
-      "precio_lista": 30238,
+      "precio_lista": 28999,
       "descuento_pct": 10,
       "url": "https://www.liverpool.com.mx/tienda/pdp/laptop-w9611-16-pulgadas-full-hd-intel-core-i9-intel-arc-16-gb-ram-1-tb/1195568533",
       "angelopolis": {
@@ -571,8 +571,13 @@
       "descuento_pct": 3,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-unisex-con-gps/1194825801",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 1,
+        "colores": [
+          {
+            "color": "Blanco",
+            "piezas": 1
+          }
+        ]
       }
     },
     {
@@ -833,11 +838,11 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
       "angelopolis": {
-        "piezas": 12,
+        "piezas": 11,
         "colores": [
           {
             "color": "Morado",
-            "piezas": 12
+            "piezas": 11
           }
         ]
       }
@@ -875,7 +880,7 @@
       "descuento_pct": 7,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 118,
+        "piezas": 117,
         "colores": [
           {
             "color": "Plateado",
@@ -887,7 +892,7 @@
           },
           {
             "color": "Morado",
-            "piezas": 67
+            "piezas": 66
           },
           {
             "color": "Blanco",
@@ -910,11 +915,11 @@
     },
     {
       "nombre": "Smartwatch GT 4 con GPS",
-      "precio": 4697,
+      "precio": 4949,
       "precio_hasta": null,
-      "precio_lista": 5699,
-      "descuento_pct": 18,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142196908",
+      "precio_lista": 5630,
+      "descuento_pct": 12,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142206032",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -922,11 +927,11 @@
     },
     {
       "nombre": "Smartwatch GT 4 con GPS",
-      "precio": 4949,
+      "precio": 4697,
       "precio_hasta": null,
-      "precio_lista": 5630,
-      "descuento_pct": 12,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142206032",
+      "precio_lista": 5699,
+      "descuento_pct": 18,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142196908",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -998,7 +1003,7 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-7-pro-con-gps/1208054721",
       "angelopolis": {
-        "piezas": 8,
+        "piezas": 7,
         "colores": [
           {
             "color": "Amarillo",
@@ -1006,7 +1011,7 @@
           },
           {
             "color": "Negro",
-            "piezas": 3
+            "piezas": 2
           },
           {
             "color": "Verde",
@@ -1052,11 +1057,11 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-runner-2-con-gps/1195410362",
       "angelopolis": {
-        "piezas": 15,
+        "piezas": 14,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 3
+            "piezas": 2
           },
           {
             "color": "Blanco",
@@ -1146,17 +1151,17 @@
     },
     {
       "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
-      "precio": 6299,
+      "precio": 8099,
       "precio_hasta": null,
-      "precio_lista": 7999,
-      "descuento_pct": 21,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895161",
+      "precio_lista": 9999,
+      "descuento_pct": 19,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
       "angelopolis": {
-        "piezas": 2,
+        "piezas": 1,
         "colores": [
           {
-            "color": "Gris",
-            "piezas": 2
+            "color": "Lila",
+            "piezas": 1
           }
         ]
       }
@@ -1175,14 +1180,19 @@
     },
     {
       "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
-      "precio": 13843,
+      "precio": 6299,
       "precio_hasta": null,
-      "precio_lista": 17996,
-      "descuento_pct": 23,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
+      "precio_lista": 7999,
+      "descuento_pct": 21,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895161",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 2,
+        "colores": [
+          {
+            "color": "Gris",
+            "piezas": 2
+          }
+        ]
       }
     },
     {
@@ -1222,7 +1232,7 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 65,
+        "piezas": 64,
         "colores": [
           {
             "color": "Gris",
@@ -1230,7 +1240,7 @@
           },
           {
             "color": "Azul",
-            "piezas": 19
+            "piezas": 18
           }
         ]
       }
@@ -1254,18 +1264,6 @@
       "precio_lista": 12999,
       "descuento_pct": 24,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-s-pulgadas-256-gb-de-almacenamiento-de-12-gb-ram/1192544072",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Tablet Matepad 11.5 S pulgadas con teclado magnético 256 GB de almacenamiento de 12 GB RAM",
-      "precio": 9899,
-      "precio_hasta": null,
-      "precio_lista": 12999,
-      "descuento_pct": 24,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-s-pulgadas-con-teclado-magn%c3%a9tico-256-gb-de-almacenamiento-de-12-gb-ram/1192544064",
       "angelopolis": {
         "piezas": 0,
         "colores": []
