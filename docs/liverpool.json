@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-06 22:30",
-  "total": 84,
+  "ultima_actualizacion": "2026-12-08 04:14",
+  "total": 86,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -450,13 +450,8 @@
       "descuento_pct": 21,
       "url": "https://www.liverpool.com.mx/tienda/pdp/router-inal%c3%a1mbrico-wukun-be32-31-v-1/1181984780",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Negro",
-            "piezas": 1
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -566,25 +561,20 @@
     {
       "nombre": "Smartband Band 11 unisex con GPS",
       "precio": 1167,
-      "precio_hasta": 1999,
+      "precio_hasta": 2499,
       "precio_lista": 1199,
       "descuento_pct": 3,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-unisex-con-gps/1194825801",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Blanco",
-            "piezas": 1
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
       "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
-      "precio": 60800,
+      "precio": 60793,
       "precio_hasta": null,
-      "precio_lista": 79040,
+      "precio_lista": 79031,
       "descuento_pct": 23,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x3-oled-6-4-pulgadas-mvno/1144551733",
       "angelopolis": {
@@ -838,11 +828,11 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
       "angelopolis": {
-        "piezas": 11,
+        "piezas": 10,
         "colores": [
           {
             "color": "Morado",
-            "piezas": 11
+            "piezas": 10
           }
         ]
       }
@@ -880,7 +870,7 @@
       "descuento_pct": 7,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 117,
+        "piezas": 115,
         "colores": [
           {
             "color": "Plateado",
@@ -892,11 +882,11 @@
           },
           {
             "color": "Morado",
-            "piezas": 66
+            "piezas": 65
           },
           {
             "color": "Blanco",
-            "piezas": 16
+            "piezas": 15
           }
         ]
       }
@@ -915,11 +905,11 @@
     },
     {
       "nombre": "Smartwatch GT 4 con GPS",
-      "precio": 4949,
+      "precio": 4697,
       "precio_hasta": null,
-      "precio_lista": 5630,
-      "descuento_pct": 12,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142206032",
+      "precio_lista": 5699,
+      "descuento_pct": 18,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142196908",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -927,11 +917,11 @@
     },
     {
       "nombre": "Smartwatch GT 4 con GPS",
-      "precio": 4697,
+      "precio": 4949,
       "precio_hasta": null,
-      "precio_lista": 5699,
-      "descuento_pct": 18,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142196908",
+      "precio_lista": 5630,
+      "descuento_pct": 12,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142206032",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -1105,6 +1095,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Watch D3 con GPS",
+      "precio": 9999,
+      "precio_hasta": null,
+      "precio_lista": null,
+      "descuento_pct": null,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1220414455",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Watch Ultimate 2 unisex con GPS",
       "precio": 19999,
       "precio_hasta": 22999,
@@ -1186,13 +1188,8 @@
       "descuento_pct": 21,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895161",
       "angelopolis": {
-        "piezas": 2,
-        "colores": [
-          {
-            "color": "Gris",
-            "piezas": 2
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -1284,6 +1281,18 @@
             "piezas": 6
           }
         ]
+      }
+    },
+    {
+      "nombre": "Tablet Matepad Se 11 11 pulgadas 128 GB de almacenamiento de 8 GB RAM",
+      "precio": 4499,
+      "precio_hasta": null,
+      "precio_lista": 4999,
+      "descuento_pct": 10,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1159067625",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
       }
     },
     {
