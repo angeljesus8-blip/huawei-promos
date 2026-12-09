@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-08 04:14",
-  "total": 86,
+  "ultima_actualizacion": "2026-12-09 01:23",
+  "total": 87,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -572,9 +572,9 @@
     },
     {
       "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
-      "precio": 60793,
+      "precio": 60895,
       "precio_hasta": null,
-      "precio_lista": 79031,
+      "precio_lista": 79164,
       "descuento_pct": 23,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x3-oled-6-4-pulgadas-mvno/1144551733",
       "angelopolis": {
@@ -870,7 +870,7 @@
       "descuento_pct": 7,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 115,
+        "piezas": 114,
         "colores": [
           {
             "color": "Plateado",
@@ -878,7 +878,7 @@
           },
           {
             "color": "Negro",
-            "piezas": 31
+            "piezas": 30
           },
           {
             "color": "Morado",
@@ -972,7 +972,7 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-6-con-gps/1185327867",
       "angelopolis": {
-        "piezas": 8,
+        "piezas": 9,
         "colores": [
           {
             "color": "Gris",
@@ -981,6 +981,10 @@
           {
             "color": "Negro",
             "piezas": 2
+          },
+          {
+            "color": "Morado",
+            "piezas": 1
           }
         ]
       }
@@ -1100,6 +1104,18 @@
       "precio_hasta": null,
       "precio_lista": null,
       "descuento_pct": null,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Smartwatch Watch D3 con GPS",
+      "precio": 9999,
+      "precio_hasta": null,
+      "precio_lista": null,
+      "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1220414455",
       "angelopolis": {
         "piezas": 0,
@@ -1152,20 +1168,27 @@
       }
     },
     {
-      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
-      "precio": 8099,
+      "nombre": "Smartwatch kids X1 con GPS",
+      "precio": 4999,
       "precio_hasta": null,
-      "precio_lista": 9999,
-      "descuento_pct": 19,
+      "precio_lista": null,
+      "descuento_pct": null,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-con-gps/1201134176",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
+      "precio": 13160,
+      "precio_hasta": null,
+      "precio_lista": 17108,
+      "descuento_pct": 23,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Lila",
-            "piezas": 1
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -1229,11 +1252,11 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 64,
+        "piezas": 63,
         "colores": [
           {
             "color": "Gris",
-            "piezas": 46
+            "piezas": 45
           },
           {
             "color": "Azul",
@@ -1281,18 +1304,6 @@
             "piezas": 6
           }
         ]
-      }
-    },
-    {
-      "nombre": "Tablet Matepad Se 11 11 pulgadas 128 GB de almacenamiento de 8 GB RAM",
-      "precio": 4499,
-      "precio_hasta": null,
-      "precio_lista": 4999,
-      "descuento_pct": 10,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1159067625",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
