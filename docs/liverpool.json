@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-09 01:23",
-  "total": 87,
+  "ultima_actualizacion": "2026-12-10 05:42",
+  "total": 84,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -384,9 +384,9 @@
     },
     {
       "nombre": "Laptop W9611 16 pulgadas Full HD Intel Core i9 Intel Arc 16 GB RAM 1 TB",
-      "precio": 26099,
+      "precio": 27069,
       "precio_hasta": null,
-      "precio_lista": 28999,
+      "precio_lista": 30238,
       "descuento_pct": 10,
       "url": "https://www.liverpool.com.mx/tienda/pdp/laptop-w9611-16-pulgadas-full-hd-intel-core-i9-intel-arc-16-gb-ram-1-tb/1195568533",
       "angelopolis": {
@@ -560,23 +560,11 @@
     },
     {
       "nombre": "Smartband Band 11 unisex con GPS",
-      "precio": 1167,
+      "precio": 1161,
       "precio_hasta": 2499,
-      "precio_lista": 1199,
-      "descuento_pct": 3,
+      "precio_lista": 1899,
+      "descuento_pct": 39,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-unisex-con-gps/1194825801",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
-      "precio": 60895,
-      "precio_hasta": null,
-      "precio_lista": 79164,
-      "descuento_pct": 23,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x3-oled-6-4-pulgadas-mvno/1144551733",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -646,18 +634,6 @@
       "precio_lista": null,
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-80-ultra-oled-6-8-pulgadas-mvno/1181804504",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Smartphone Pura 70 Bundle Freebuds Pro 3 OLED 6.6 pulgadas MVNO",
-      "precio": 22424,
-      "precio_hasta": null,
-      "precio_lista": 29151,
-      "descuento_pct": 23,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-70-bundle-freebuds-pro-3-oled-6-6-pulgadas-mvno/1155503663",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -1181,18 +1157,6 @@
     },
     {
       "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
-      "precio": 13160,
-      "precio_hasta": null,
-      "precio_lista": 17108,
-      "descuento_pct": 23,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
       "precio": 8099,
       "precio_hasta": null,
       "precio_lista": 9999,
@@ -1235,13 +1199,8 @@
       "descuento_pct": 22,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-mini-8-8-pulgadas-256-gb-de-almacenamiento-de-12-gb-ram/1199428353",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Verde claro",
-            "piezas": 1
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {

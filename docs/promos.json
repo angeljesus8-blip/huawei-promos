@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-09 01:18",
+  "ultima_actualizacion": "2026-12-10 05:38",
   "total": 70,
   "productos": [
     {
@@ -643,9 +643,9 @@
     {
       "nombre": "HUAWEI WATCH KIDS X1",
       "categoria": "Wearables",
-      "precio_actual": 3999,
+      "precio_actual": 3199,
       "precio_original": 4999,
-      "descuento_pct": 20,
+      "descuento_pct": 36,
       "es_bundle": false,
       "badge": "",
       "regalos": [],
