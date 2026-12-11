@@ -1,7 +1,18 @@
 {
-  "ultima_actualizacion": "2026-12-10 05:38",
-  "total": 70,
+  "ultima_actualizacion": "2026-12-11 07:37",
+  "total": 73,
   "productos": [
+    {
+      "nombre": "HUAWEI Pura X MAX",
+      "categoria": "Smartphones",
+      "precio_actual": null,
+      "precio_original": null,
+      "badge": "NUEVO",
+      "link": "https://consumer.huawei.com/mx/phones/pura-x-max/",
+      "descuento_pct": null,
+      "es_bundle": false,
+      "regalos": []
+    },
     {
       "nombre": "HUAWEI Pura 90s Pro Max",
       "categoria": "Smartphones",
@@ -51,30 +62,16 @@
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura-80-series-buy/?productId=10052685388417"
     },
     {
-      "nombre": "HUAWEI Pura 80",
+      "nombre": "HUAWEI Mate 80 Pro",
       "categoria": "Smartphones",
-      "precio_actual": 10999,
-      "precio_original": 21499,
-      "descuento_pct": 49,
+      "precio_actual": 14999,
+      "precio_original": 29999,
+      "descuento_pct": 50,
       "es_bundle": true,
       "badge": "",
       "regalos": [
-        "HUAWEI FreeClip"
+        "HUAWEI FreeBuds Pro 4"
       ],
-      "cupon": null,
-      "imagen": null,
-      "link": "https://consumer.huawei.com/mx/phones/pura80/",
-      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura-80-series-buy/?productId=10052912736851"
-    },
-    {
-      "nombre": "HUAWEI Mate 80 Pro",
-      "categoria": "Smartphones",
-      "precio_actual": null,
-      "precio_original": null,
-      "descuento_pct": null,
-      "es_bundle": false,
-      "badge": "",
-      "regalos": [],
       "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate80-pro/",
@@ -193,6 +190,22 @@
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/pura80-ultra/",
       "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura-80-series-buy/?productId=10052871398415"
+    },
+    {
+      "nombre": "HUAWEI Pura 80",
+      "categoria": "Smartphones",
+      "precio_actual": 10999,
+      "precio_original": 21499,
+      "descuento_pct": 49,
+      "es_bundle": true,
+      "badge": "",
+      "regalos": [
+        "HUAWEI FreeClip"
+      ],
+      "cupon": null,
+      "imagen": null,
+      "link": "https://consumer.huawei.com/mx/phones/pura80/",
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura-80-series-buy/?productId=10052912736851"
     },
     {
       "nombre": "HUAWEI nova 14 Pro",
@@ -337,6 +350,17 @@
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-mini-buy/?productId=10052489242674"
     },
     {
+      "nombre": "HUAWEI MatePad Air Z",
+      "categoria": "Tablets",
+      "precio_actual": null,
+      "precio_original": null,
+      "badge": "NUEVO\n12 pulgadas",
+      "link": "https://consumer.huawei.com/mx/tablets/matepad-air-z/",
+      "descuento_pct": null,
+      "es_bundle": false,
+      "regalos": []
+    },
+    {
       "nombre": "HUAWEI MatePad Air",
       "categoria": "Tablets",
       "precio_actual": 16999,
@@ -353,17 +377,6 @@
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-air/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-air-buy/?productId=10052346989041"
-    },
-    {
-      "nombre": "HUAWEI MatePad Air PaperMatte Edition",
-      "categoria": "Tablets",
-      "precio_actual": null,
-      "precio_original": null,
-      "badge": "11.5 pulgadas",
-      "link": "https://consumer.huawei.com/mx/tablets/matepad-air-papermatte-edition/",
-      "descuento_pct": null,
-      "es_bundle": false,
-      "regalos": []
     },
     {
       "nombre": "HUAWEI MatePad 11.5\"S",
@@ -440,6 +453,17 @@
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/tablets/matepad-pro-12-2/",
       "link_compra": "https://consumer.huawei.com/mx/offer/tablets/matepad-pro-12-buy/?productId=10052138557340"
+    },
+    {
+      "nombre": "HUAWEI MatePad Air PaperMatte Edition",
+      "categoria": "Tablets",
+      "precio_actual": null,
+      "precio_original": null,
+      "badge": "11.5 pulgadas",
+      "link": "https://consumer.huawei.com/mx/tablets/matepad-air-papermatte-edition/",
+      "descuento_pct": null,
+      "es_bundle": false,
+      "regalos": []
     },
     {
       "nombre": "HUAWEI MatePad PaperMatte Edition",
@@ -553,6 +577,17 @@
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-gt-runner-2/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-gt-runner-2-buy/?productId=10052268123502"
+    },
+    {
+      "nombre": "HUAWEI WATCH Air",
+      "categoria": "Wearables",
+      "precio_actual": null,
+      "precio_original": null,
+      "badge": "NUEVO",
+      "link": "https://consumer.huawei.com/mx/wearables/watch-air/",
+      "descuento_pct": null,
+      "es_bundle": false,
+      "regalos": []
     },
     {
       "nombre": "HUAWEI WATCH FIT 5 Pro",
