@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-14 05:36",
+  "ultima_actualizacion": "2026-12-15 12:00",
   "total": 73,
   "productos": [
     {
@@ -126,24 +126,42 @@
     {
       "nombre": "HUAWEI nova 16s Pro",
       "categoria": "Smartphones",
-      "precio_actual": null,
-      "precio_original": null,
+      "precio_actual": 14999,
+      "precio_original": 19999,
+      "descuento_pct": 25,
+      "es_bundle": true,
       "badge": "",
+      "regalos": [
+        "HUAWEI WATCH FIT 4 Pro GPS",
+        "HUAWEI Cargador Super Max 100W (Para Teléfonos"
+      ],
+      "cupon": {
+        "codigo": "ANOVA1K",
+        "monto": 1000
+      },
+      "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova16s-pro/",
-      "descuento_pct": null,
-      "es_bundle": false,
-      "regalos": []
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/nova16s-buy/?productId=10052455812440"
     },
     {
       "nombre": "HUAWEI nova 16s",
       "categoria": "Smartphones",
-      "precio_actual": null,
-      "precio_original": null,
+      "precio_actual": 11999,
+      "precio_original": 16999,
+      "descuento_pct": 29,
+      "es_bundle": true,
       "badge": "",
+      "regalos": [
+        "HUAWEI WATCH FIT 4 Pro GPS",
+        "HUAWEI Cargador Super Max 100W (Para Teléfonos"
+      ],
+      "cupon": {
+        "codigo": "ANOVA1K",
+        "monto": 1000
+      },
+      "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova16s/",
-      "descuento_pct": null,
-      "es_bundle": false,
-      "regalos": []
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/nova16s-buy/?productId=10052488467316"
     },
     {
       "nombre": "HUAWEI nova 15 Max",
