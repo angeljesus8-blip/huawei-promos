@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-16 07:33",
-  "total": 82,
+  "ultima_actualizacion": "2026-12-16 22:45",
+  "total": 83,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -112,10 +112,10 @@
     },
     {
       "nombre": "Audífonos True Wireless Freebuds Se 3 inalámbricos",
-      "precio": 999,
+      "precio": 699,
       "precio_hasta": 1199,
-      "precio_lista": null,
-      "descuento_pct": null,
+      "precio_lista": 999,
+      "descuento_pct": 30,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-3-inal%c3%a1mbricos/1170187822",
       "angelopolis": {
         "piezas": 0,
@@ -540,6 +540,18 @@
       }
     },
     {
+      "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
+      "precio": 61705,
+      "precio_hasta": null,
+      "precio_lista": 80216,
+      "descuento_pct": 23,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x3-oled-6-4-pulgadas-mvno/1144551733",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartphone Mate Xt Ultimate Design OLED 6.4 pulgadas MVNO",
       "precio": 59999,
       "precio_hasta": null,
@@ -620,6 +632,18 @@
       "precio_lista": 39999,
       "descuento_pct": 20,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-80-ultra-oled-6-8-pulgadas-mvno/1181804504",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Smartphone Pura 70 Bundle Freebuds Pro 3 OLED 6.6 pulgadas MVNO",
+      "precio": 22424,
+      "precio_hasta": null,
+      "precio_lista": 29151,
+      "descuento_pct": 23,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-70-bundle-freebuds-pro-3-oled-6-6-pulgadas-mvno/1155503663",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -783,6 +807,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Fit 4 con GPS",
+      "precio": 2199,
+      "precio_hasta": null,
+      "precio_lista": 3499,
+      "descuento_pct": 37,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Fit 5 Pro con GPS",
       "precio": 4499,
       "precio_hasta": null,
@@ -811,15 +847,15 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 90,
+        "piezas": 88,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 22
+            "piezas": 21
           },
           {
             "color": "Morado",
-            "piezas": 56
+            "piezas": 55
           },
           {
             "color": "Blanco",
@@ -1049,18 +1085,6 @@
       }
     },
     {
-      "nombre": "Smartwatch Watch D3 con GPS",
-      "precio": 7999,
-      "precio_hasta": null,
-      "precio_lista": 9999,
-      "descuento_pct": 20,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Smartwatch Watch Ultimate 2 unisex con GPS",
       "precio": 17999,
       "precio_hasta": 20699,
@@ -1100,18 +1124,6 @@
       "precio_lista": 4999,
       "descuento_pct": 20,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-con-gps/1201134176",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Tablet MatePad 11.5 pulgadas 128 GB de almacenamiento de 8 GB RAM",
-      "precio": 6299,
-      "precio_hasta": null,
-      "precio_lista": 6999,
-      "descuento_pct": 10,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1182895152",
       "angelopolis": {
         "piezas": 0,
         "colores": []

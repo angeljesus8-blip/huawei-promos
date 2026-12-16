@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-16 07:29",
-  "total": 73,
+  "ultima_actualizacion": "2026-12-16 22:40",
+  "total": 72,
   "productos": [
     {
       "nombre": "HUAWEI Pura X MAX",
@@ -592,17 +592,6 @@
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/wearables/watch-gt-runner-2/",
       "link_compra": "https://consumer.huawei.com/mx/offer/wearables/watch-gt-runner-2-buy/?productId=10052268123502"
-    },
-    {
-      "nombre": "HUAWEI WATCH Air",
-      "categoria": "Wearables",
-      "precio_actual": null,
-      "precio_original": null,
-      "badge": "NUEVO",
-      "link": "https://consumer.huawei.com/mx/wearables/watch-air/",
-      "descuento_pct": null,
-      "es_bundle": false,
-      "regalos": []
     },
     {
       "nombre": "HUAWEI WATCH FIT 5 Pro",
