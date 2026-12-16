@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-15 12:04",
-  "total": 81,
+  "ultima_actualizacion": "2026-12-16 07:33",
+  "total": 82,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -32,7 +32,7 @@
     {
       "nombre": "Audífonos In-Ear Freeclip inalámbricos",
       "precio": 1999,
-      "precio_hasta": null,
+      "precio_hasta": 3119,
       "precio_lista": 2999,
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-in-ear-freeclip-inal%c3%a1mbricos/1148875084",
@@ -76,7 +76,7 @@
     },
     {
       "nombre": "Audífonos True Wireless Freebuds Pro 3 inalámbricos con cancelacion de ruido",
-      "precio": 4988,
+      "precio": 5088,
       "precio_hasta": null,
       "precio_lista": null,
       "descuento_pct": null,
@@ -330,11 +330,11 @@
       "descuento_pct": 10,
       "url": "https://www.liverpool.com.mx/tienda/pdp/laptop-matebook-16-pulgadas-wuxga-intel-core-i5-intel-uhd-graphics-16-gb-ram-512-gb/1208818798",
       "angelopolis": {
-        "piezas": 11,
+        "piezas": 12,
         "colores": [
           {
             "color": "Gris",
-            "piezas": 11
+            "piezas": 12
           }
         ]
       }
@@ -517,10 +517,10 @@
     },
     {
       "nombre": "Smartband Band 11 Pro unisex GPS integrado",
-      "precio": 2399,
+      "precio": 1099,
       "precio_hasta": null,
-      "precio_lista": null,
-      "descuento_pct": null,
+      "precio_lista": 1399,
+      "descuento_pct": 21,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-pro-unisex-gps-integrado/1194836358",
       "angelopolis": {
         "piezas": 0,
@@ -530,7 +530,7 @@
     {
       "nombre": "Smartband Band 11 unisex con GPS",
       "precio": 899,
-      "precio_hasta": 1749,
+      "precio_hasta": 1999,
       "precio_lista": 1199,
       "descuento_pct": 25,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-unisex-con-gps/1194825801",
@@ -783,18 +783,6 @@
       }
     },
     {
-      "nombre": "Smartwatch Fit 4 con GPS",
-      "precio": 2199,
-      "precio_hasta": null,
-      "precio_lista": 3499,
-      "descuento_pct": 37,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Smartwatch Fit 5 Pro con GPS",
       "precio": 4499,
       "precio_hasta": null,
@@ -823,15 +811,15 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 93,
+        "piezas": 90,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 24
+            "piezas": 22
           },
           {
             "color": "Morado",
-            "piezas": 57
+            "piezas": 56
           },
           {
             "color": "Blanco",
@@ -842,7 +830,7 @@
     },
     {
       "nombre": "Smartwatch Fit New con GPS",
-      "precio": 3385,
+      "precio": 3485,
       "precio_hasta": 3629,
       "precio_lista": null,
       "descuento_pct": null,
@@ -921,7 +909,7 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-6-con-gps/1185327867",
       "angelopolis": {
-        "piezas": 7,
+        "piezas": 6,
         "colores": [
           {
             "color": "Gris",
@@ -929,7 +917,7 @@
           },
           {
             "color": "Negro",
-            "piezas": 2
+            "piezas": 1
           }
         ]
       }
@@ -1061,6 +1049,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Watch D3 con GPS",
+      "precio": 7999,
+      "precio_hasta": null,
+      "precio_lista": 9999,
+      "descuento_pct": 20,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Watch Ultimate 2 unisex con GPS",
       "precio": 17999,
       "precio_hasta": 20699,
@@ -1088,6 +1088,30 @@
       "precio_lista": null,
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-ultimate-design-spring-con-gps/1208055212",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Smartwatch kids X1 con GPS",
+      "precio": 3999,
+      "precio_hasta": null,
+      "precio_lista": 4999,
+      "descuento_pct": 20,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-con-gps/1201134176",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Tablet MatePad 11.5 pulgadas 128 GB de almacenamiento de 8 GB RAM",
+      "precio": 6299,
+      "precio_hasta": null,
+      "precio_lista": 6999,
+      "descuento_pct": 10,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1182895152",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -1154,7 +1178,7 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 59,
+        "piezas": 58,
         "colores": [
           {
             "color": "Gris",
@@ -1162,7 +1186,7 @@
           },
           {
             "color": "Azul",
-            "piezas": 14
+            "piezas": 13
           }
         ]
       }
@@ -1199,25 +1223,13 @@
       "descuento_pct": 17,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-pro-max-13-pulgadas-512-gb-de-almacenamiento-de-12-gb-ram/1202630771",
       "angelopolis": {
-        "piezas": 6,
+        "piezas": 7,
         "colores": [
           {
             "color": "Azul",
-            "piezas": 6
+            "piezas": 7
           }
         ]
-      }
-    },
-    {
-      "nombre": "Tablet Matepad Se 11 11 pulgadas 128 GB de almacenamiento de 8 GB RAM",
-      "precio": 4499,
-      "precio_hasta": null,
-      "precio_lista": 4999,
-      "descuento_pct": 10,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1159067625",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
@@ -1240,8 +1252,13 @@
       "descuento_pct": 24,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-air-8-256gb-rosa-m-pen-pro-12-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1207938773",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 2,
+        "colores": [
+          {
+            "color": "Rosa claro",
+            "piezas": 2
+          }
+        ]
       }
     },
     {

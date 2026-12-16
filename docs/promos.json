@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-15 12:00",
+  "ultima_actualizacion": "2026-12-16 07:29",
   "total": 73,
   "productos": [
     {
@@ -64,14 +64,12 @@
     {
       "nombre": "HUAWEI Mate 80 Pro",
       "categoria": "Smartphones",
-      "precio_actual": 14999,
-      "precio_original": 29999,
-      "descuento_pct": 50,
-      "es_bundle": true,
+      "precio_actual": null,
+      "precio_original": null,
+      "descuento_pct": null,
+      "es_bundle": false,
       "badge": "",
-      "regalos": [
-        "HUAWEI FreeBuds Pro 4"
-      ],
+      "regalos": [],
       "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate80-pro/",
@@ -86,7 +84,8 @@
       "es_bundle": true,
       "badge": "",
       "regalos": [
-        "HUAWEI WATCH 5 (Cellular + GPS)"
+        "HUAWEI WATCH GT Runner 2 Caja de aleación de",
+        "HUAWEI WATCH GT Runner 2 Racing Legend Edition Caja de aleación de"
       ],
       "cupon": null,
       "imagen": null,
@@ -96,18 +95,16 @@
     {
       "nombre": "HUAWEI Mate XT ULTIMATE DESIGN",
       "categoria": "Smartphones",
-      "precio_actual": 49999,
-      "precio_original": 69999,
-      "descuento_pct": 29,
-      "es_bundle": true,
+      "precio_actual": null,
+      "precio_original": null,
+      "descuento_pct": null,
+      "es_bundle": false,
       "badge": "",
-      "regalos": [
-        "HUAWEI WATCH Ultimate"
-      ],
+      "regalos": [],
       "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate-xt-ultimate-design/",
-      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate-xt-ultimate-design-buy/?productId=10052380026799"
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate-xt-ultimate-design-buy/"
     },
     {
       "nombre": "HUAWEI Mate X6",
