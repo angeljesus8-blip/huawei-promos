@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-16 22:40",
+  "ultima_actualizacion": "2026-12-17 19:44",
   "total": 72,
   "productos": [
     {
@@ -269,36 +269,42 @@
     {
       "nombre": "HUAWEI nova 13 Pro",
       "categoria": "Smartphones",
-      "precio_actual": 24999,
-      "precio_original": 32999,
-      "descuento_pct": 24,
+      "precio_actual": 14999,
+      "precio_original": 19999,
+      "descuento_pct": 25,
       "es_bundle": true,
       "badge": "NUEVO",
       "regalos": [
-        "HUAWEI FreeBuds Pro 5",
-        "HUAWEI Servicio Premium (Pura 90s Pro Max)"
+        "HUAWEI WATCH FIT 4 Pro GPS",
+        "HUAWEI Cargador Super Max 100W (Para Teléfonos"
       ],
-      "cupon": null,
+      "cupon": {
+        "codigo": "ANOVA1K",
+        "monto": 1000
+      },
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova13-pro/",
-      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura90s-pro-buy/?productId=10052119644151"
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/nova16s-buy/?productId=10052455812440"
     },
     {
       "nombre": "HUAWEI nova 13",
       "categoria": "Smartphones",
-      "precio_actual": 24999,
-      "precio_original": 32999,
-      "descuento_pct": 24,
+      "precio_actual": 14999,
+      "precio_original": 19999,
+      "descuento_pct": 25,
       "es_bundle": true,
       "badge": "NUEVO",
       "regalos": [
-        "HUAWEI FreeBuds Pro 5",
-        "HUAWEI Servicio Premium (Pura 90s Pro Max)"
+        "HUAWEI WATCH FIT 4 Pro GPS",
+        "HUAWEI Cargador Super Max 100W (Para Teléfonos"
       ],
-      "cupon": null,
+      "cupon": {
+        "codigo": "ANOVA1K",
+        "monto": 1000
+      },
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova13/",
-      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/pura90s-pro-buy/?productId=10052119644151"
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/nova16s-buy/?productId=10052455812440"
     },
     {
       "nombre": "HUAWEI nova Y61",

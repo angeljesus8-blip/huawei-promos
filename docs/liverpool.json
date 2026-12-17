@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-16 22:45",
-  "total": 83,
+  "ultima_actualizacion": "2026-12-17 19:48",
+  "total": 84,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -32,7 +32,7 @@
     {
       "nombre": "Audífonos In-Ear Freeclip inalámbricos",
       "precio": 1999,
-      "precio_hasta": 3119,
+      "precio_hasta": 3109,
       "precio_lista": 2999,
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-in-ear-freeclip-inal%c3%a1mbricos/1148875084",
@@ -94,8 +94,13 @@
       "descuento_pct": 28,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-2-inal%c3%a1mbricos/1192281839",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 16,
+        "colores": [
+          {
+            "color": "Blanco",
+            "piezas": 16
+          }
+        ]
       }
     },
     {
@@ -112,10 +117,10 @@
     },
     {
       "nombre": "Audífonos True Wireless Freebuds Se 3 inalámbricos",
-      "precio": 699,
+      "precio": 999,
       "precio_hasta": 1199,
-      "precio_lista": 999,
-      "descuento_pct": 30,
+      "precio_lista": null,
+      "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-3-inal%c3%a1mbricos/1170187822",
       "angelopolis": {
         "piezas": 0,
@@ -230,7 +235,7 @@
       "descuento_pct": 47,
       "url": "https://www.liverpool.com.mx/tienda/pdp/bundle-smartphone-mate-80-pro-oled-6-7-pulgadas/1197566777",
       "angelopolis": {
-        "piezas": 5,
+        "piezas": 4,
         "colores": [
           {
             "color": "Dorado",
@@ -238,7 +243,7 @@
           },
           {
             "color": "Verde",
-            "piezas": 4
+            "piezas": 3
           }
         ]
       }
@@ -341,9 +346,9 @@
     },
     {
       "nombre": "Laptop W9611 16 pulgadas Full HD Intel Core i9 Intel Arc 16 GB RAM 1 TB",
-      "precio": 26099,
+      "precio": 27069,
       "precio_hasta": null,
-      "precio_lista": 28999,
+      "precio_lista": 30238,
       "descuento_pct": 10,
       "url": "https://www.liverpool.com.mx/tienda/pdp/laptop-w9611-16-pulgadas-full-hd-intel-core-i9-intel-arc-16-gb-ram-1-tb/1195568533",
       "angelopolis": {
@@ -383,8 +388,21 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/nova-16s-oled-6-67-pulgadas/1210007186",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 23,
+        "colores": [
+          {
+            "color": "Negro",
+            "piezas": 8
+          },
+          {
+            "color": "Azul claro",
+            "piezas": 7
+          },
+          {
+            "color": "Rosa",
+            "piezas": 8
+          }
+        ]
       }
     },
     {
@@ -419,8 +437,13 @@
       "descuento_pct": 35,
       "url": "https://www.liverpool.com.mx/tienda/pdp/router-inal%c3%a1mbrico-wukun-be32-31-v-1/1181984780",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 2,
+        "colores": [
+          {
+            "color": "Negro",
+            "piezas": 2
+          }
+        ]
       }
     },
     {
@@ -448,11 +471,11 @@
       "descuento_pct": 26,
       "url": "https://www.liverpool.com.mx/tienda/pdp/router-al%c3%a1mbrico-e-inal%c3%a1mbrico-be3-pro-v-1/1188538793",
       "angelopolis": {
-        "piezas": 1,
+        "piezas": 3,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 1
+            "piezas": 3
           }
         ]
       }
@@ -511,8 +534,13 @@
       "descuento_pct": 24,
       "url": "https://www.liverpool.com.mx/tienda/pdp/set-router-al%c3%a1mbrico-e-inal%c3%a1mbrico-mesh-3/1192303474",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 5,
+        "colores": [
+          {
+            "color": "Blanco",
+            "piezas": 5
+          }
+        ]
       }
     },
     {
@@ -600,8 +628,13 @@
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-16s-pro-oled-6-83-pulgadas/1220233665",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 6,
+        "colores": [
+          {
+            "color": "Azul",
+            "piezas": 6
+          }
+        ]
       }
     },
     {
@@ -657,10 +690,14 @@
       "descuento_pct": 32,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-90s-pro-oled-6-6-pulgadas/1204389108",
       "angelopolis": {
-        "piezas": 2,
+        "piezas": 3,
         "colores": [
           {
-            "color": "Rosa claro",
+            "color": "Naranja",
+            "piezas": 1
+          },
+          {
+            "color": "Rosa Claro",
             "piezas": 1
           },
           {
@@ -804,18 +841,6 @@
             "piezas": 2
           }
         ]
-      }
-    },
-    {
-      "nombre": "Smartwatch Fit 4 con GPS",
-      "precio": 2199,
-      "precio_hasta": null,
-      "precio_lista": 3499,
-      "descuento_pct": 37,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
@@ -1085,6 +1110,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Watch D3 con GPS",
+      "precio": 7999,
+      "precio_hasta": null,
+      "precio_lista": 9999,
+      "descuento_pct": 20,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Watch Ultimate 2 unisex con GPS",
       "precio": 17999,
       "precio_hasta": 20699,
@@ -1130,6 +1167,18 @@
       }
     },
     {
+      "nombre": "Tablet MatePad 11.5 pulgadas 128 GB de almacenamiento de 8 GB RAM",
+      "precio": 6299,
+      "precio_hasta": null,
+      "precio_lista": 6999,
+      "descuento_pct": 10,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1182895152",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
       "precio": 8099,
       "precio_hasta": null,
@@ -1137,11 +1186,11 @@
       "descuento_pct": 19,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
       "angelopolis": {
-        "piezas": 1,
+        "piezas": 12,
         "colores": [
           {
             "color": "Lila",
-            "piezas": 1
+            "piezas": 12
           }
         ]
       }
@@ -1154,8 +1203,13 @@
       "descuento_pct": 19,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895187",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 12,
+        "colores": [
+          {
+            "color": "Gris",
+            "piezas": 12
+          }
+        ]
       }
     },
     {
@@ -1223,8 +1277,13 @@
       "descuento_pct": 31,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-s-pulgadas-256-gb-de-almacenamiento-de-12-gb-ram/1192544072",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 11,
+        "colores": [
+          {
+            "color": "Verde",
+            "piezas": 11
+          }
+        ]
       }
     },
     {
