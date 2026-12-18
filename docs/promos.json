@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-17 19:44",
+  "ultima_actualizacion": "2026-12-18 19:39",
   "total": 72,
   "productos": [
     {
@@ -95,16 +95,18 @@
     {
       "nombre": "HUAWEI Mate XT ULTIMATE DESIGN",
       "categoria": "Smartphones",
-      "precio_actual": null,
-      "precio_original": null,
-      "descuento_pct": null,
-      "es_bundle": false,
+      "precio_actual": 49999,
+      "precio_original": 69999,
+      "descuento_pct": 29,
+      "es_bundle": true,
       "badge": "",
-      "regalos": [],
+      "regalos": [
+        "HUAWEI WATCH Ultimate"
+      ],
       "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/mate-xt-ultimate-design/",
-      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate-xt-ultimate-design-buy/"
+      "link_compra": "https://consumer.huawei.com/mx/offer/telefonos/mate-xt-ultimate-design-buy/?productId=10052380026799"
     },
     {
       "nombre": "HUAWEI Mate X6",
@@ -225,14 +227,12 @@
     {
       "nombre": "HUAWEI nova 14 Pro",
       "categoria": "Smartphones",
-      "precio_actual": 10999,
-      "precio_original": 16999,
-      "descuento_pct": 35,
-      "es_bundle": true,
+      "precio_actual": 16999,
+      "precio_original": null,
+      "descuento_pct": null,
+      "es_bundle": false,
       "badge": "",
-      "regalos": [
-        "HUAWEI FreeClip"
-      ],
+      "regalos": [],
       "cupon": null,
       "imagen": null,
       "link": "https://consumer.huawei.com/mx/phones/nova14-pro/",
@@ -544,9 +544,9 @@
     {
       "nombre": "HUAWEI WATCH 5",
       "categoria": "Wearables",
-      "precio_actual": 4499,
-      "precio_original": 9999,
-      "descuento_pct": 55,
+      "precio_actual": 3999,
+      "precio_original": 8999,
+      "descuento_pct": 56,
       "es_bundle": false,
       "badge": "",
       "regalos": [],
@@ -794,9 +794,9 @@
     {
       "nombre": "HUAWEI WATCH FIT 4 Pro",
       "categoria": "Wearables",
-      "precio_actual": 2999,
-      "precio_original": 4999,
-      "descuento_pct": 40,
+      "precio_actual": 4999,
+      "precio_original": null,
+      "descuento_pct": null,
       "es_bundle": false,
       "badge": "",
       "regalos": [],
@@ -808,9 +808,9 @@
     {
       "nombre": "HUAWEI WATCH FIT 4",
       "categoria": "Wearables",
-      "precio_actual": 2999,
-      "precio_original": 4999,
-      "descuento_pct": 40,
+      "precio_actual": 4999,
+      "precio_original": 3999,
+      "descuento_pct": null,
       "es_bundle": false,
       "badge": "",
       "regalos": [],
