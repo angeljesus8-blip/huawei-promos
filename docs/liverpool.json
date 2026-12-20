@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-19 19:16",
-  "total": 82,
+  "ultima_actualizacion": "2026-12-20 19:15",
+  "total": 81,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 1,
   "productos": [
@@ -32,7 +32,7 @@
     {
       "nombre": "Audífonos In-Ear Freeclip inalámbricos",
       "precio": 1999,
-      "precio_hasta": 3119,
+      "precio_hasta": 3109,
       "precio_lista": 2999,
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-in-ear-freeclip-inal%c3%a1mbricos/1148875084",
@@ -49,11 +49,11 @@
       "descuento_pct": 22,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-over-ear-freeclip-2-s-inal%c3%a1mbricos-con-cancelacion-de-ruido/1206317503",
       "angelopolis": {
-        "piezas": 8,
+        "piezas": 7,
         "colores": [
           {
             "color": "Plateado",
-            "piezas": 7
+            "piezas": 6
           },
           {
             "color": "Azul",
@@ -94,11 +94,11 @@
       "descuento_pct": 28,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-2-inal%c3%a1mbricos/1192281839",
       "angelopolis": {
-        "piezas": 15,
+        "piezas": 12,
         "colores": [
           {
             "color": "Blanco",
-            "piezas": 15
+            "piezas": 12
           }
         ]
       }
@@ -300,19 +300,14 @@
     },
     {
       "nombre": "Laptop MateBook 16 pulgadas Full HD Intel Core i5 Intel UHD 16 GB RAM 1 TB",
-      "precio": 26999,
+      "precio": 24399,
       "precio_hasta": null,
-      "precio_lista": 29999,
-      "descuento_pct": 10,
+      "precio_lista": 37539,
+      "descuento_pct": 35,
       "url": "https://www.liverpool.com.mx/tienda/pdp/laptop-matebook-16-pulgadas-full-hd-intel-core-i5-intel-uhd-16-gb-ram-1-tb/1195568541",
       "angelopolis": {
-        "piezas": 17,
-        "colores": [
-          {
-            "color": "Gris",
-            "piezas": 17
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -546,7 +541,7 @@
     {
       "nombre": "Smartband Band 11 unisex con GPS",
       "precio": 899,
-      "precio_hasta": 1999,
+      "precio_hasta": null,
       "precio_lista": 1199,
       "descuento_pct": 25,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-unisex-con-gps/1194825801",
@@ -685,7 +680,7 @@
             "piezas": 1
           },
           {
-            "color": "Rosa Claro",
+            "color": "Rosa claro",
             "piezas": 1
           },
           {
@@ -755,6 +750,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Band 6",
+      "precio": 1798,
+      "precio_hasta": null,
+      "precio_lista": null,
+      "descuento_pct": null,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-band-6/1110660010",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Band 8",
       "precio": 1549,
       "precio_hasta": 1748,
@@ -820,6 +827,23 @@
       }
     },
     {
+      "nombre": "Smartwatch Fit 4 con GPS",
+      "precio": 2199,
+      "precio_hasta": null,
+      "precio_lista": 3499,
+      "descuento_pct": 37,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
+      "angelopolis": {
+        "piezas": 1,
+        "colores": [
+          {
+            "color": "Morado",
+            "piezas": 1
+          }
+        ]
+      }
+    },
+    {
       "nombre": "Smartwatch Fit 5 Pro con GPS",
       "precio": 4499,
       "precio_hasta": null,
@@ -848,15 +872,15 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 83,
+        "piezas": 81,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 19
+            "piezas": 18
           },
           {
             "color": "Morado",
-            "piezas": 52
+            "piezas": 51
           },
           {
             "color": "Blanco",
@@ -921,12 +945,8 @@
       "descuento_pct": 19,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-6-pro-con-gps/1185329134",
       "angelopolis": {
-        "piezas": 14,
+        "piezas": 13,
         "colores": [
-          {
-            "color": "Plateado",
-            "piezas": 1
-          },
           {
             "color": "Negro",
             "piezas": 4
@@ -946,15 +966,11 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-6-con-gps/1185327867",
       "angelopolis": {
-        "piezas": 5,
+        "piezas": 4,
         "colores": [
           {
             "color": "Gris",
             "piezas": 4
-          },
-          {
-            "color": "Negro",
-            "piezas": 1
           }
         ]
       }
@@ -999,11 +1015,11 @@
             "piezas": 7
           },
           {
-            "color": "Azul Claro",
+            "color": "Azul claro",
             "piezas": 4
           },
           {
-            "color": "Azul Claro",
+            "color": "Azul",
             "piezas": 12
           }
         ]
@@ -1086,18 +1102,6 @@
       }
     },
     {
-      "nombre": "Smartwatch Watch D3 con GPS",
-      "precio": 7999,
-      "precio_hasta": null,
-      "precio_lista": 9999,
-      "descuento_pct": 20,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Smartwatch Watch Ultimate 2 unisex con GPS",
       "precio": 17999,
       "precio_hasta": 20699,
@@ -1131,47 +1135,6 @@
       }
     },
     {
-      "nombre": "Smartwatch kids X1 Pro con GPS",
-      "precio": 5499,
-      "precio_hasta": null,
-      "precio_lista": 6999,
-      "descuento_pct": 21,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-pro-con-gps/1202080762",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Tablet MatePad 11.5 pulgadas 128 GB de almacenamiento de 8 GB RAM",
-      "precio": 6299,
-      "precio_hasta": null,
-      "precio_lista": 6999,
-      "descuento_pct": 10,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1182895152",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
-      "precio": 8099,
-      "precio_hasta": null,
-      "precio_lista": 9999,
-      "descuento_pct": 19,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
-      "angelopolis": {
-        "piezas": 12,
-        "colores": [
-          {
-            "color": "Rosa Claro",
-            "piezas": 12
-          }
-        ]
-      }
-    },
-    {
       "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
       "precio": 8099,
       "precio_hasta": null,
@@ -1184,6 +1147,23 @@
           {
             "color": "Gris",
             "piezas": 12
+          }
+        ]
+      }
+    },
+    {
+      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
+      "precio": 8099,
+      "precio_hasta": null,
+      "precio_lista": 9999,
+      "descuento_pct": 19,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
+      "angelopolis": {
+        "piezas": 11,
+        "colores": [
+          {
+            "color": "Lila",
+            "piezas": 11
           }
         ]
       }
@@ -1220,7 +1200,7 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 54,
+        "piezas": 53,
         "colores": [
           {
             "color": "Gris",
@@ -1228,7 +1208,7 @@
           },
           {
             "color": "Azul",
-            "piezas": 11
+            "piezas": 10
           }
         ]
       }
