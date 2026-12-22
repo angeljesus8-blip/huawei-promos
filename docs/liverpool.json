@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-21 22:38",
-  "total": 83,
+  "ultima_actualizacion": "2026-12-22 20:55",
+  "total": 85,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 0,
   "productos": [
@@ -72,7 +72,7 @@
     },
     {
       "nombre": "Audífonos True Wireless Freebuds Pro 3 inalámbricos con cancelacion de ruido",
-      "precio": 5083,
+      "precio": 5088,
       "precio_hasta": null,
       "precio_lista": null,
       "descuento_pct": null,
@@ -102,11 +102,11 @@
       "descuento_pct": 28,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-2-inal%c3%a1mbricos/1192281839",
       "angelopolis": {
-        "piezas": 11,
+        "piezas": 10,
         "colores": [
           {
             "color": "Blanco",
-            "piezas": 11
+            "piezas": 10
           }
         ]
       }
@@ -282,10 +282,10 @@
     },
     {
       "nombre": "Celular NOVA Y73 LCD 6.67 pulgadas Telcel",
-      "precio": 4999,
+      "precio": 4149,
       "precio_hasta": null,
       "precio_lista": 5999,
-      "descuento_pct": 17,
+      "descuento_pct": 31,
       "url": "https://www.liverpool.com.mx/tienda/pdp/celular-nova-y73-lcd-6-67-pulgadas-telcel/1191227598",
       "angelopolis": {
         "piezas": 0,
@@ -293,11 +293,23 @@
       }
     },
     {
-      "nombre": "Laptop MateBook 16 pulgadas Full HD Intel Core i5 Intel UHD 16 GB RAM 1 TB",
-      "precio": 24399,
+      "nombre": "Kit/Set/Smartwatch/Smartband Band 11 Integrado No aplica",
+      "precio": 899,
       "precio_hasta": null,
-      "precio_lista": 37539,
-      "descuento_pct": 35,
+      "precio_lista": 1199,
+      "descuento_pct": 25,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/kit-set-smartwatch-smartband-band-11-integrado-no-aplica/1194825801",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Laptop MateBook 16 pulgadas Full HD Intel Core i5 Intel UHD 16 GB RAM 1 TB",
+      "precio": 26999,
+      "precio_hasta": null,
+      "precio_lista": 29999,
+      "descuento_pct": 10,
       "url": "https://www.liverpool.com.mx/tienda/pdp/laptop-matebook-16-pulgadas-full-hd-intel-core-i5-intel-uhd-16-gb-ram-1-tb/1195568541",
       "angelopolis": {
         "piezas": 0,
@@ -389,18 +401,6 @@
       "precio_lista": 649,
       "descuento_pct": 15,
       "url": "https://www.liverpool.com.mx/tienda/pdp/router-inal%c3%a1mbrico-ws5203-20-v-1/1178428779",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Router Inalámbrico WS7001-32",
-      "precio": 764,
-      "precio_hasta": null,
-      "precio_lista": 899,
-      "descuento_pct": 15,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/router-inal%c3%a1mbrico-ws7001-32/1161468475",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -533,24 +533,24 @@
       }
     },
     {
-      "nombre": "Smartband Band 11 Pro unisex GPS integrado",
-      "precio": 1099,
-      "precio_hasta": null,
-      "precio_lista": 1399,
-      "descuento_pct": 21,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-pro-unisex-gps-integrado/1194836358",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
       "precio": 61705,
       "precio_hasta": null,
       "precio_lista": 80216,
       "descuento_pct": 23,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x3-oled-6-4-pulgadas-mvno/1144551733",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Smartphone Mate X6 OLED 6.4 pulgadas MVNO",
+      "precio": 25934,
+      "precio_hasta": null,
+      "precio_lista": 39999,
+      "descuento_pct": 35,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x6-oled-6-4-pulgadas-mvno/1170174305",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -576,13 +576,8 @@
       "descuento_pct": 10,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-15-max-touch-screen-6-8-pulgadas/1201169387",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Negro",
-            "piezas": 1
-          }
-        ]
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -811,11 +806,11 @@
       "descuento_pct": 36,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-pro-con-gps/1177631396",
       "angelopolis": {
-        "piezas": 2,
+        "piezas": 1,
         "colores": [
           {
             "color": "Verde",
-            "piezas": 2
+            "piezas": 1
           }
         ]
       }
@@ -849,11 +844,11 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 79,
+        "piezas": 78,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 16
+            "piezas": 15
           },
           {
             "color": "Morado",
@@ -868,7 +863,7 @@
     },
     {
       "nombre": "Smartwatch Fit New con GPS",
-      "precio": 3480,
+      "precio": 3485,
       "precio_hasta": 3629,
       "precio_lista": null,
       "descuento_pct": null,
@@ -981,19 +976,15 @@
       "descuento_pct": 36,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-7-con-gps/1208054801",
       "angelopolis": {
-        "piezas": 25,
+        "piezas": 12,
         "colores": [
           {
             "color": "Amarillo",
-            "piezas": 7
+            "piezas": 6
           },
           {
             "color": "Negro",
             "piezas": 6
-          },
-          {
-            "color": "Azul",
-            "piezas": 12
           }
         ]
       }
@@ -1017,6 +1008,18 @@
             "piezas": 12
           }
         ]
+      }
+    },
+    {
+      "nombre": "Smartwatch Kids 4 Pro con GPS",
+      "precio": 3499,
+      "precio_hasta": null,
+      "precio_lista": null,
+      "descuento_pct": null,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-4-pro-con-gps/1119013891",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -1051,6 +1054,18 @@
             "piezas": 1
           }
         ]
+      }
+    },
+    {
+      "nombre": "Smartwatch Watch D3 con GPS",
+      "precio": 7999,
+      "precio_hasta": null,
+      "precio_lista": 9999,
+      "descuento_pct": 20,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -1114,18 +1129,6 @@
       "precio_lista": 6999,
       "descuento_pct": 21,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-pro-con-gps/1202080762",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Smartwatch kids X1 con GPS",
-      "precio": 3999,
-      "precio_hasta": null,
-      "precio_lista": 4999,
-      "descuento_pct": 20,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-con-gps/1201134176",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -1237,6 +1240,18 @@
             "piezas": 11
           }
         ]
+      }
+    },
+    {
+      "nombre": "Tablet Matepad 11.5 S pulgadas con teclado magnético 256 GB de almacenamiento de 12 GB RAM",
+      "precio": 8999,
+      "precio_hasta": null,
+      "precio_lista": 12999,
+      "descuento_pct": 31,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-s-pulgadas-con-teclado-magn%c3%a9tico-256-gb-de-almacenamiento-de-12-gb-ram/1192544064",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
       }
     },
     {
