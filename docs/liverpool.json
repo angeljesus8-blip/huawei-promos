@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-22 20:55",
-  "total": 85,
+  "ultima_actualizacion": "2026-12-23 20:41",
+  "total": 83,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 0,
   "productos": [
@@ -143,7 +143,7 @@
       "descuento_pct": 35,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freeclip-2-inal%c3%a1mbricos/1190965498",
       "angelopolis": {
-        "piezas": 20,
+        "piezas": 19,
         "colores": [
           {
             "color": "Rosa claro",
@@ -155,7 +155,7 @@
           },
           {
             "color": "Morado",
-            "piezas": 4
+            "piezas": 3
           },
           {
             "color": "Azul",
@@ -219,32 +219,20 @@
       }
     },
     {
-      "nombre": "Bundle smartphone Mate 80 Pro OLED 6.7 pulgadas",
+      "nombre": "Bundle smartphone Mate 80 Pro de 6.7 pulgadas con batería de 5200 mAh",
       "precio": 15999,
       "precio_hasta": null,
       "precio_lista": 29999,
       "descuento_pct": 47,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/bundle-smartphone-mate-80-pro-oled-6-7-pulgadas/1197566777",
+      "url": "https://www.liverpool.com.mx/tienda/pdp/bundle-smartphone-mate-80-pro-de-6-7-pulgadas-con-bater%c3%ada-de-5200-mah/1197566777",
       "angelopolis": {
-        "piezas": 3,
+        "piezas": 2,
         "colores": [
           {
             "color": "Verde",
-            "piezas": 3
+            "piezas": 2
           }
         ]
-      }
-    },
-    {
-      "nombre": "Bundle smartphone Mate X7 OLED 8 pulgadas MVNO",
-      "precio": 27999,
-      "precio_hasta": null,
-      "precio_lista": 48999,
-      "descuento_pct": 43,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/bundle-smartphone-mate-x7-oled-8-pulgadas-mvno/1192282398",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
@@ -287,18 +275,6 @@
       "precio_lista": 5999,
       "descuento_pct": 31,
       "url": "https://www.liverpool.com.mx/tienda/pdp/celular-nova-y73-lcd-6-67-pulgadas-telcel/1191227598",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Kit/Set/Smartwatch/Smartband Band 11 Integrado No aplica",
-      "precio": 899,
-      "precio_hasta": null,
-      "precio_lista": 1199,
-      "descuento_pct": 25,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/kit-set-smartwatch-smartband-band-11-integrado-no-aplica/1194825801",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -557,6 +533,18 @@
       }
     },
     {
+      "nombre": "Smartphone Mate X7 bundle con pantalla OLED de 8 pulgadas",
+      "precio": 27999,
+      "precio_hasta": null,
+      "precio_lista": 48999,
+      "descuento_pct": 43,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-mate-x7-bundle-con-pantalla-oled-de-8-pulgadas/1192282398",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartphone Mate Xt Ultimate Design OLED 6.4 pulgadas MVNO",
       "precio": 59999,
       "precio_hasta": null,
@@ -569,15 +557,24 @@
       }
     },
     {
-      "nombre": "Smartphone NOVA 15 MAX Touch Screen 6.8 pulgadas",
-      "precio": 8999,
+      "nombre": "Smartphone NOVA Y74 de 6.67 pulgadas",
+      "precio": 4599,
       "precio_hasta": null,
-      "precio_lista": 9999,
-      "descuento_pct": 10,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-15-max-touch-screen-6-8-pulgadas/1201169387",
+      "precio_lista": 5999,
+      "descuento_pct": 23,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-y74-de-6-67-pulgadas/1202035716",
       "angelopolis": {
-        "piezas": 0,
-        "colores": []
+        "piezas": 14,
+        "colores": [
+          {
+            "color": "Negro",
+            "piezas": 7
+          },
+          {
+            "color": "Azul",
+            "piezas": 7
+          }
+        ]
       }
     },
     {
@@ -587,6 +584,18 @@
       "precio_lista": null,
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-13-oled-6-7-pulgadas-mvno/1181804474",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Smartphone Nova 15 Max de 6.8 pulgadas con pantalla HD+",
+      "precio": 8999,
+      "precio_hasta": null,
+      "precio_lista": 9999,
+      "descuento_pct": 10,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-15-max-de-6-8-pulgadas-con-pantalla-hd/1201169387",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -605,27 +614,6 @@
           {
             "color": "Azul",
             "piezas": 6
-          }
-        ]
-      }
-    },
-    {
-      "nombre": "Smartphone Nova Y74 LCD 6.67 pulgadas",
-      "precio": 4599,
-      "precio_hasta": null,
-      "precio_lista": 5999,
-      "descuento_pct": 23,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-y74-lcd-6-67-pulgadas/1202035716",
-      "angelopolis": {
-        "piezas": 14,
-        "colores": [
-          {
-            "color": "Negro",
-            "piezas": 7
-          },
-          {
-            "color": "Azul",
-            "piezas": 7
           }
         ]
       }
@@ -655,37 +643,12 @@
       }
     },
     {
-      "nombre": "Smartphone Pura 90S Pro OLED 6.6 pulgadas",
-      "precio": 18999,
-      "precio_hasta": null,
-      "precio_lista": 27999,
-      "descuento_pct": 32,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-90s-pro-oled-6-6-pulgadas/1204389108",
-      "angelopolis": {
-        "piezas": 3,
-        "colores": [
-          {
-            "color": "Naranja",
-            "piezas": 1
-          },
-          {
-            "color": "Rosa claro",
-            "piezas": 1
-          },
-          {
-            "color": "Negro",
-            "piezas": 1
-          }
-        ]
-      }
-    },
-    {
-      "nombre": "Smartphone Pura 90s Pro Max OLED 6.9 pulgadas",
+      "nombre": "Smartphone Pura 90s Pro Max de 6.9 pulgadas",
       "precio": 24999,
       "precio_hasta": null,
       "precio_lista": 32999,
       "descuento_pct": 24,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-90s-pro-max-oled-6-9-pulgadas/1204390866",
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-90s-pro-max-de-6-9-pulgadas/1204390866",
       "angelopolis": {
         "piezas": 6,
         "colores": [
@@ -699,6 +662,31 @@
           },
           {
             "color": "Dorado",
+            "piezas": 1
+          }
+        ]
+      }
+    },
+    {
+      "nombre": "Smartphone Pura 90s Pro de 6.6 pulgadas con pantalla OLED",
+      "precio": 18999,
+      "precio_hasta": null,
+      "precio_lista": 27999,
+      "descuento_pct": 32,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-pura-90s-pro-de-6-6-pulgadas-con-pantalla-oled/1204389108",
+      "angelopolis": {
+        "piezas": 3,
+        "colores": [
+          {
+            "color": "Naranja",
+            "piezas": 1
+          },
+          {
+            "color": "Rosa claro",
+            "piezas": 1
+          },
+          {
+            "color": "Negro",
             "piezas": 1
           }
         ]
@@ -787,18 +775,6 @@
       }
     },
     {
-      "nombre": "Smartwatch Fit 3 unisex con GPS",
-      "precio": 3499,
-      "precio_hasta": null,
-      "precio_lista": 3598,
-      "descuento_pct": 3,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-3-unisex-con-gps/1155144191",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Smartwatch Fit 4 Pro con GPS",
       "precio": 3199,
       "precio_hasta": null,
@@ -816,6 +792,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Fit 4 con GPS",
+      "precio": 2199,
+      "precio_hasta": null,
+      "precio_lista": 3499,
+      "descuento_pct": 37,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Fit 5 Pro con GPS",
       "precio": 4499,
       "precio_hasta": null,
@@ -823,15 +811,15 @@
       "descuento_pct": 36,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-pro-con-gps/1199405886",
       "angelopolis": {
-        "piezas": 16,
+        "piezas": 14,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 6
+            "piezas": 5
           },
           {
             "color": "Blanco",
-            "piezas": 10
+            "piezas": 9
           }
         ]
       }
@@ -844,11 +832,11 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 78,
+        "piezas": 76,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 15
+            "piezas": 14
           },
           {
             "color": "Morado",
@@ -856,7 +844,7 @@
           },
           {
             "color": "Blanco",
-            "piezas": 12
+            "piezas": 11
           }
         ]
       }
@@ -976,7 +964,7 @@
       "descuento_pct": 36,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-7-con-gps/1208054801",
       "angelopolis": {
-        "piezas": 12,
+        "piezas": 24,
         "colores": [
           {
             "color": "Amarillo",
@@ -985,6 +973,10 @@
           {
             "color": "Negro",
             "piezas": 6
+          },
+          {
+            "color": "Azul",
+            "piezas": 12
           }
         ]
       }
@@ -1008,18 +1000,6 @@
             "piezas": 12
           }
         ]
-      }
-    },
-    {
-      "nombre": "Smartwatch Kids 4 Pro con GPS",
-      "precio": 3499,
-      "precio_hasta": null,
-      "precio_lista": null,
-      "descuento_pct": null,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-4-pro-con-gps/1119013891",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
@@ -1062,25 +1042,13 @@
       "precio_hasta": null,
       "precio_lista": 9999,
       "descuento_pct": 20,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1210293804",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
-      "nombre": "Smartwatch Watch D3 con GPS",
-      "precio": 7999,
-      "precio_hasta": null,
-      "precio_lista": 9999,
-      "descuento_pct": 20,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1220414455",
       "angelopolis": {
-        "piezas": 6,
+        "piezas": 4,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 4
+            "piezas": 2
           },
           {
             "color": "Café claro",
@@ -1142,13 +1110,25 @@
       "descuento_pct": 19,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
       "angelopolis": {
-        "piezas": 11,
+        "piezas": 10,
         "colores": [
           {
             "color": "Lila",
-            "piezas": 11
+            "piezas": 10
           }
         ]
+      }
+    },
+    {
+      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
+      "precio": 6299,
+      "precio_hasta": null,
+      "precio_lista": 7999,
+      "descuento_pct": 21,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895161",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
       }
     },
     {
@@ -1159,11 +1139,11 @@
       "descuento_pct": 19,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895187",
       "angelopolis": {
-        "piezas": 11,
+        "piezas": 10,
         "colores": [
           {
             "color": "Gris",
-            "piezas": 11
+            "piezas": 10
           }
         ]
       }
@@ -1200,15 +1180,15 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 49,
+        "piezas": 45,
         "colores": [
           {
             "color": "Gris",
-            "piezas": 41
+            "piezas": 39
           },
           {
             "color": "Azul",
-            "piezas": 8
+            "piezas": 6
           }
         ]
       }
