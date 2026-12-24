@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-23 20:41",
-  "total": 83,
+  "ultima_actualizacion": "2026-12-24 20:43",
+  "total": 79,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 0,
   "productos": [
@@ -28,7 +28,7 @@
     {
       "nombre": "Audífonos In-Ear Freeclip inalámbricos",
       "precio": 1999,
-      "precio_hasta": 3119,
+      "precio_hasta": 3109,
       "precio_lista": 2999,
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-in-ear-freeclip-inal%c3%a1mbricos/1148875084",
@@ -102,11 +102,11 @@
       "descuento_pct": 28,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-2-inal%c3%a1mbricos/1192281839",
       "angelopolis": {
-        "piezas": 10,
+        "piezas": 8,
         "colores": [
           {
             "color": "Blanco",
-            "piezas": 10
+            "piezas": 8
           }
         ]
       }
@@ -143,7 +143,7 @@
       "descuento_pct": 35,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freeclip-2-inal%c3%a1mbricos/1190965498",
       "angelopolis": {
-        "piezas": 19,
+        "piezas": 18,
         "colores": [
           {
             "color": "Rosa claro",
@@ -151,7 +151,7 @@
           },
           {
             "color": "Negro",
-            "piezas": 4
+            "piezas": 3
           },
           {
             "color": "Morado",
@@ -189,7 +189,7 @@
       "descuento_pct": 30,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-pro-5-inal%c3%a1mbricos-con-cancelaci%c3%b3n-de-ruido/1194331230",
       "angelopolis": {
-        "piezas": 14,
+        "piezas": 13,
         "colores": [
           {
             "color": "Gris",
@@ -197,7 +197,7 @@
           },
           {
             "color": "Blanco",
-            "piezas": 8
+            "piezas": 7
           },
           {
             "color": "Arena",
@@ -390,11 +390,11 @@
       "descuento_pct": 35,
       "url": "https://www.liverpool.com.mx/tienda/pdp/router-inal%c3%a1mbrico-wukun-be32-31-v-1/1181984780",
       "angelopolis": {
-        "piezas": 2,
+        "piezas": 1,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 2
+            "piezas": 1
           }
         ]
       }
@@ -564,15 +564,15 @@
       "descuento_pct": 23,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-y74-de-6-67-pulgadas/1202035716",
       "angelopolis": {
-        "piezas": 14,
+        "piezas": 12,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 7
+            "piezas": 6
           },
           {
             "color": "Azul",
-            "piezas": 7
+            "piezas": 6
           }
         ]
       }
@@ -682,7 +682,7 @@
             "piezas": 1
           },
           {
-            "color": "Rosa claro",
+            "color": "Rosa Claro",
             "piezas": 1
           },
           {
@@ -782,23 +782,6 @@
       "descuento_pct": 36,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-pro-con-gps/1177631396",
       "angelopolis": {
-        "piezas": 1,
-        "colores": [
-          {
-            "color": "Verde",
-            "piezas": 1
-          }
-        ]
-      }
-    },
-    {
-      "nombre": "Smartwatch Fit 4 con GPS",
-      "precio": 2199,
-      "precio_hasta": null,
-      "precio_lista": 3499,
-      "descuento_pct": 37,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
-      "angelopolis": {
         "piezas": 0,
         "colores": []
       }
@@ -832,15 +815,15 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 76,
+        "piezas": 71,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 14
+            "piezas": 12
           },
           {
             "color": "Morado",
-            "piezas": 51
+            "piezas": 48
           },
           {
             "color": "Blanco",
@@ -964,7 +947,7 @@
       "descuento_pct": 36,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-7-con-gps/1208054801",
       "angelopolis": {
-        "piezas": 24,
+        "piezas": 23,
         "colores": [
           {
             "color": "Amarillo",
@@ -976,7 +959,7 @@
           },
           {
             "color": "Azul",
-            "piezas": 12
+            "piezas": 11
           }
         ]
       }
@@ -1091,18 +1074,6 @@
       }
     },
     {
-      "nombre": "Smartwatch kids X1 Pro con GPS",
-      "precio": 5499,
-      "precio_hasta": null,
-      "precio_lista": 6999,
-      "descuento_pct": 21,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-kids-x1-pro-con-gps/1202080762",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
       "precio": 8099,
       "precio_hasta": null,
@@ -1113,22 +1084,10 @@
         "piezas": 10,
         "colores": [
           {
-            "color": "Lila",
+            "color": "Rosa Claro",
             "piezas": 10
           }
         ]
-      }
-    },
-    {
-      "nombre": "Tablet MatePad 11.5 pulgadas 256 GB de almacenamiento de 8 GB RAM",
-      "precio": 6299,
-      "precio_hasta": null,
-      "precio_lista": 7999,
-      "descuento_pct": 21,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895161",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
@@ -1180,15 +1139,15 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 45,
+        "piezas": 42,
         "colores": [
           {
             "color": "Gris",
-            "piezas": 39
+            "piezas": 38
           },
           {
             "color": "Azul",
-            "piezas": 6
+            "piezas": 4
           }
         ]
       }
@@ -1220,18 +1179,6 @@
             "piezas": 11
           }
         ]
-      }
-    },
-    {
-      "nombre": "Tablet Matepad 11.5 S pulgadas con teclado magnético 256 GB de almacenamiento de 12 GB RAM",
-      "precio": 8999,
-      "precio_hasta": null,
-      "precio_lista": 12999,
-      "descuento_pct": 31,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-s-pulgadas-con-teclado-magn%c3%a9tico-256-gb-de-almacenamiento-de-12-gb-ram/1192544064",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
       }
     },
     {
