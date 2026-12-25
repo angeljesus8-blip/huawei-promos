@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-24 20:43",
-  "total": 79,
+  "ultima_actualizacion": "2026-12-25 20:39",
+  "total": 82,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 0,
   "productos": [
@@ -28,7 +28,7 @@
     {
       "nombre": "Audífonos In-Ear Freeclip inalámbricos",
       "precio": 1999,
-      "precio_hasta": 3109,
+      "precio_hasta": 3119,
       "precio_lista": 2999,
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-in-ear-freeclip-inal%c3%a1mbricos/1148875084",
@@ -509,6 +509,18 @@
       }
     },
     {
+      "nombre": "Smartband Band 11 Pro unisex GPS integrado",
+      "precio": 1099,
+      "precio_hasta": null,
+      "precio_lista": 1399,
+      "descuento_pct": 21,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-pro-unisex-gps-integrado/1194836358",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
       "precio": 61705,
       "precio_hasta": null,
@@ -584,6 +596,18 @@
       "precio_lista": null,
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-13-oled-6-7-pulgadas-mvno/1181804474",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Smartphone Nova 13 Pro OLED 6.7 pulgadas MVNO",
+      "precio": 14999,
+      "precio_hasta": null,
+      "precio_lista": null,
+      "descuento_pct": null,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartphone-nova-13-pro-oled-6-7-pulgadas-mvno/1177627631",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -682,7 +706,7 @@
             "piezas": 1
           },
           {
-            "color": "Rosa Claro",
+            "color": "Rosa claro",
             "piezas": 1
           },
           {
@@ -775,6 +799,18 @@
       }
     },
     {
+      "nombre": "Smartwatch Fit 3 unisex con GPS",
+      "precio": 3499,
+      "precio_hasta": null,
+      "precio_lista": 3598,
+      "descuento_pct": 3,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-3-unisex-con-gps/1155144191",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
       "nombre": "Smartwatch Fit 4 Pro con GPS",
       "precio": 3199,
       "precio_hasta": null,
@@ -815,7 +851,7 @@
       "descuento_pct": 40,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-5-con-gps/1199500218",
       "angelopolis": {
-        "piezas": 71,
+        "piezas": 68,
         "colores": [
           {
             "color": "Negro",
@@ -823,7 +859,7 @@
           },
           {
             "color": "Morado",
-            "piezas": 48
+            "piezas": 45
           },
           {
             "color": "Blanco",
@@ -846,11 +882,11 @@
     },
     {
       "nombre": "Smartwatch GT 4 con GPS",
-      "precio": 4949,
+      "precio": 4697,
       "precio_hasta": null,
-      "precio_lista": 5630,
-      "descuento_pct": 12,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142206032",
+      "precio_lista": 5699,
+      "descuento_pct": 18,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142196908",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -858,11 +894,11 @@
     },
     {
       "nombre": "Smartwatch GT 4 con GPS",
-      "precio": 4697,
+      "precio": 4949,
       "precio_hasta": null,
-      "precio_lista": 5699,
-      "descuento_pct": 18,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142196908",
+      "precio_lista": 5630,
+      "descuento_pct": 12,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-gt-4-con-gps/1142206032",
       "angelopolis": {
         "piezas": 0,
         "colores": []
@@ -1027,7 +1063,7 @@
       "descuento_pct": 20,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1220414455",
       "angelopolis": {
-        "piezas": 4,
+        "piezas": 3,
         "colores": [
           {
             "color": "Negro",
@@ -1035,7 +1071,7 @@
           },
           {
             "color": "Café claro",
-            "piezas": 2
+            "piezas": 1
           }
         ]
       }
@@ -1081,11 +1117,11 @@
       "descuento_pct": 19,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1182895179",
       "angelopolis": {
-        "piezas": 10,
+        "piezas": 9,
         "colores": [
           {
-            "color": "Rosa Claro",
-            "piezas": 10
+            "color": "Lila",
+            "piezas": 9
           }
         ]
       }
@@ -1139,7 +1175,7 @@
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-se-11-8-128gb-m-pen-bolo-11-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1207724358",
       "angelopolis": {
-        "piezas": 42,
+        "piezas": 41,
         "colores": [
           {
             "color": "Gris",
@@ -1147,7 +1183,7 @@
           },
           {
             "color": "Azul",
-            "piezas": 4
+            "piezas": 3
           }
         ]
       }
@@ -1189,11 +1225,11 @@
       "descuento_pct": 17,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-pro-max-13-pulgadas-512-gb-de-almacenamiento-de-12-gb-ram/1202630771",
       "angelopolis": {
-        "piezas": 7,
+        "piezas": 6,
         "colores": [
           {
             "color": "Azul",
-            "piezas": 7
+            "piezas": 6
           }
         ]
       }
@@ -1218,11 +1254,11 @@
       "descuento_pct": 24,
       "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-air-8-256gb-rosa-m-pen-pro-12-pulgadas-256-gb-de-almacenamiento-de-8-gb-ram/1207938773",
       "angelopolis": {
-        "piezas": 2,
+        "piezas": 1,
         "colores": [
           {
             "color": "Rosa claro",
-            "piezas": 2
+            "piezas": 1
           }
         ]
       }
