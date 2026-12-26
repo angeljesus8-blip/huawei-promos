@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-25 20:39",
-  "total": 82,
+  "ultima_actualizacion": "2026-12-26 19:32",
+  "total": 83,
   "sucursal": "Liverpool Angelópolis",
   "inventario_sin_dato": 0,
   "productos": [
@@ -28,7 +28,7 @@
     {
       "nombre": "Audífonos In-Ear Freeclip inalámbricos",
       "precio": 1999,
-      "precio_hasta": 3119,
+      "precio_hasta": 3109,
       "precio_lista": 2999,
       "descuento_pct": 33,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-in-ear-freeclip-inal%c3%a1mbricos/1148875084",
@@ -84,7 +84,7 @@
     },
     {
       "nombre": "Audífonos True Wireless Freebuds Pro 4 inalámbricos con cancelacion de ruido",
-      "precio": 6838,
+      "precio": 6907,
       "precio_hasta": null,
       "precio_lista": null,
       "descuento_pct": null,
@@ -102,11 +102,11 @@
       "descuento_pct": 28,
       "url": "https://www.liverpool.com.mx/tienda/pdp/aud%c3%adfonos-true-wireless-freebuds-se-2-inal%c3%a1mbricos/1192281839",
       "angelopolis": {
-        "piezas": 8,
+        "piezas": 7,
         "colores": [
           {
             "color": "Blanco",
-            "piezas": 8
+            "piezas": 7
           }
         ]
       }
@@ -509,18 +509,6 @@
       }
     },
     {
-      "nombre": "Smartband Band 11 Pro unisex GPS integrado",
-      "precio": 1099,
-      "precio_hasta": null,
-      "precio_lista": 1399,
-      "descuento_pct": 21,
-      "url": "https://www.liverpool.com.mx/tienda/pdp/smartband-band-11-pro-unisex-gps-integrado/1194836358",
-      "angelopolis": {
-        "piezas": 0,
-        "colores": []
-      }
-    },
-    {
       "nombre": "Smartphone Mate X3 OLED 6.4 pulgadas MVNO",
       "precio": 61705,
       "precio_hasta": null,
@@ -823,6 +811,23 @@
       }
     },
     {
+      "nombre": "Smartwatch Fit 4 con GPS",
+      "precio": 2199,
+      "precio_hasta": null,
+      "precio_lista": 3499,
+      "descuento_pct": 37,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-fit-4-con-gps/1177631345",
+      "angelopolis": {
+        "piezas": 1,
+        "colores": [
+          {
+            "color": "Morado",
+            "piezas": 1
+          }
+        ]
+      }
+    },
+    {
       "nombre": "Smartwatch Fit 5 Pro con GPS",
       "precio": 4499,
       "precio_hasta": null,
@@ -1063,11 +1068,11 @@
       "descuento_pct": 20,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-d3-con-gps/1220414455",
       "angelopolis": {
-        "piezas": 3,
+        "piezas": 2,
         "colores": [
           {
             "color": "Negro",
-            "piezas": 2
+            "piezas": 1
           },
           {
             "color": "Café claro",
@@ -1104,6 +1109,18 @@
       "precio_lista": null,
       "descuento_pct": null,
       "url": "https://www.liverpool.com.mx/tienda/pdp/smartwatch-watch-ultimate-design-spring-con-gps/1208055212",
+      "angelopolis": {
+        "piezas": 0,
+        "colores": []
+      }
+    },
+    {
+      "nombre": "Tablet MatePad 11.5 pulgadas 128 GB de almacenamiento de 8 GB RAM",
+      "precio": 6299,
+      "precio_hasta": null,
+      "precio_lista": 6999,
+      "descuento_pct": 10,
+      "url": "https://www.liverpool.com.mx/tienda/pdp/tablet-matepad-11-5-pulgadas-128-gb-de-almacenamiento-de-8-gb-ram/1182895152",
       "angelopolis": {
         "piezas": 0,
         "colores": []
